@@ -4,7 +4,7 @@ This is my first GitHub project.
 
 ## About
 
-This project is a place to lern and experiment with GitHub.
+This project is a place to learn and experiment with GitHub.
 
 ## Getting Started
 
